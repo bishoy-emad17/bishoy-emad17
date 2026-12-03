@@ -64,13 +64,14 @@
   <tr>
     <td align="center" width="33%">
       <b>Services</b><br><br>
-      <img src="https://skillicons.dev/icons?i=ts,nodejs,nestjs,py,fastapi,go" /><br>
-      <sub>REST • GraphQL • gRPC • WebSockets</sub>
+      <img src="https://skillicons.dev/icons?i=ts,nodejs,nestjs,dotnet,py,fastapi,go" /><br>
+      <sub>.NET • REST • GraphQL • gRPC • WebSockets</sub>
     </td>
     <td align="center" width="33%">
       <b>Data & Streaming</b><br><br>
       <img src="https://skillicons.dev/icons?i=postgres,redis,kafka,rabbitmq,mongodb,supabase" /><br>
-      <sub>Event Streams • Queues • Caching • Multi-Tenancy</sub>
+      <img src="https://img.shields.io/badge/Oracle-0B0F14?style=for-the-badge&logo=oracle&logoColor=8b949e&labelColor=000000" /><br>
+      <sub>Oracle • Redis Caching • Event Streams • Queues</sub>
     </td>
     <td align="center" width="33%">
       <b>Cloud & Infra</b><br><br>
@@ -91,8 +92,8 @@
     </td>
     <td align="center" width="33%">
       <b>Product Surface</b><br><br>
-      <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind" /><br>
-      <sub>Next.js • React Native • Minimal Interfaces</sub>
+      <img src="https://skillicons.dev/icons?i=nextjs,react,svelte,tailwind" /><br>
+      <sub>Next.js • SvelteKit • React Native</sub>
     </td>
   </tr>
 </table>
@@ -103,7 +104,8 @@
 | Backend | AI Systems |
 | :--- | :--- |
 | Event-Driven Architecture · CQRS · Event Sourcing | Agentic RAG · Multi-Agent Orchestration |
-| Modular Monolith ↔ Microservices | MCP Servers & Tool Integration |
+| Monolith · Modular Monolith ↔ Microservices | MCP Servers & Tool Integration |
+| Caching Layer · Redis (Cache-Aside, Write-Through) | Prompt & KV Caching |
 | Multi-Tenant SaaS · Tenant Isolation | LLM Gateway · Model Routing · Fallbacks |
 | Idempotent Workflows · Outbox · Sagas | Evaluation Pipelines · Guardrails |
 | Zero-Trust Auth · RBAC / ABAC | Semantic Caching · Cost-Aware Inference |
@@ -113,7 +115,6 @@
 ### 📊 `[ OPERATIONAL METRICS ]`
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=bishoy-emad17&show_icons=true&theme=transparent&hide_border=true&title_color=8b949e&text_color=e6edf3&icon_color=8b949e&bg_color=0b0f14" width="48%" />
-  <img src="https://streak-stats.demolab.com/?user=bishoy-emad17&theme=transparent&hide_border=true&background=0b0f14&sideNums=e6edf3&currStreakNum=e6edf3&sideLabels=8b949e&ring=8b949e&fire=8b949e&currStreakLabel=8b949e&dates=8b949e" width="48%" />
 </div>
 
 <br>
